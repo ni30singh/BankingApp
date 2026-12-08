@@ -1,9 +1,15 @@
 package com.bank.app.model;
 
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
 
 
 @Entity
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class Customer {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -14,6 +20,7 @@ public class Customer {
     private String email;
     private String phoneNumber;
 
+    /**   // commenting these because i have used lombok annotations for getter setter and contsructors
     public Customer() {
     }
 
@@ -63,7 +70,7 @@ public class Customer {
 
     public void setPhoneNumber(String phoneNumber) {
         this.phoneNumber = phoneNumber;
-    }
+    } **/
 
 
 
